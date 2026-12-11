@@ -15,7 +15,7 @@ num-bigint = "0.5"
 indicatif = "0.18"
 crossterm = "0.29"
 rayon = "1.10"
-walkdir = "2"
+walkdir = "3"
 camino = "1"
 obfstr = "0.4"
 
